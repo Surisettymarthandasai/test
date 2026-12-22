@@ -1,0 +1,23 @@
+# Dependencies & build outputs
+node_modules/
+frontend/dist/
+backend/target/
+*.class
+*.jar
+*.war
+
+# Secrets & local env
+.env
+.env.local
+.env.*.local
+
+# IDE & OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Logs & temp
+*.log
+npm-debug.log*
